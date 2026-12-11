@@ -1,0 +1,13 @@
+body {
+    background-color: aquamarine;
+
+}
+
+#titulo {
+    text-align: center;
+    color: black;
+}
+ .aviso {
+    background-color: aqua;
+    padding: 15px;
+ }

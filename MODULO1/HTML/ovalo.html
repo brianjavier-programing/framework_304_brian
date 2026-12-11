@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>modelo de cajas</title>
+    <style>
+        .padre{
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 2px solid blue;
+        }
+        .hijo{
+            position: absolute;
+            top: 60px;
+            left: 80px;
+            width: 100px;
+            height: 100px;
+            border: 2px dashed orange;
+            border-radius: 50%;
+        }
+        .hijo1{
+            position: absolute;
+            top: 60px;
+            left: 50px;
+            width: 100px;
+            height: 100px;
+            border: 2px dashed blue;
+            border-radius: 50%;
+        }
+        .hijo2{
+            position: absolute;
+            top: 90px;
+            left: 60px;
+            width: 100px;
+            height: 100px;
+            border: 2px dashed black;
+            border-radius: 50%;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="padre">
+    <div class="hijo"></div>
+    <div class="hijo1"></div>
+    <div class="hijo2"></div>
+    </div>
+</body>
+</html>

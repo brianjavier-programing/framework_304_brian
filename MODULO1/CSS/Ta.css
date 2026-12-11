@@ -1,0 +1,35 @@
+body{
+background-color: white;
+
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+
+.tablero{
+    width: 400px;
+    height: 400px;
+    border: 4px solid black;
+    margin: 30px auto;
+}
+
+.fila{
+    display: flex;
+    height: 50px;
+}
+
+.blanca{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+}
+
+.negra{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+}
+
+
